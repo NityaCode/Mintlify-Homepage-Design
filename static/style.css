@@ -11,14 +11,13 @@
   --font-size-sm: 0.875rem;
   --font-size-mg: 1.25rem;
   --font-size-lg: 1.5rem;
-}
 
-/* Global Styles */
-body {
-  font-family: var(--font-primary);
-  font-optical-sizing: auto;
-  font-weight: var(--font-weight-regular);
-  font-style: normal;
-  margin: 0;
-  padding: 0;
+  /* Colors */
+  --color-dark-bg-text: #FFF;
+  --color-light-bg-text: #08090A;
+  --color-primary-bg: #FFF;
+  --color-secondary-bg: #F7F7F7;
+  --color-btn-bg: var(--color-light-bg-text);
+  --color-btn-hover-bg: #2D2E2F;
+  --color-link: #0C8C5E;
 }
